@@ -12,3 +12,5 @@ This application seeks to build on top of the extensive reporting capabilities o
 
 ### Technology Information For Contributors 
 ### Current Developer Updates 
+
+Feature requests and bug reports can be submitted on the [Classic Threat GitHub](https://github.com/jvd33/ClassicThreat).
