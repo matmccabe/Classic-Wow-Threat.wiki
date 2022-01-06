@@ -1,0 +1,12 @@
+# Welcome to the Classic-Wow-Threat wiki!
+
+ClassicThreat is a free web application meant to help tanks in Classic WoW record and analyze their performance. 
+
+This application seeks to build on top of the extensive reporting capabilities of [Warcraft Logs](https://www.warcraftlogs.com/) in an effort to improve tank performance. 
+
+### The Web Application provides three main features:
+1. Calculator
+2. Ranking
+3. Threat Values
+
+### Current Developer Updates 
