@@ -9,4 +9,6 @@ This application seeks to build on top of the extensive reporting capabilities o
 2. Ranking
 3. Threat Values
 
+
+### Technology Information For Contributors 
 ### Current Developer Updates 
