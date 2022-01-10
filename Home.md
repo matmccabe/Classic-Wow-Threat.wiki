@@ -6,7 +6,7 @@ This application seeks to build on top of the extensive reporting capabilities o
 
 ### The Web Application provides three main features:
 1. [Calculator ](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Calculator)
-2. Ranking
+2. [Rankings ](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Ranking)
 3. Threat Values
 
 
