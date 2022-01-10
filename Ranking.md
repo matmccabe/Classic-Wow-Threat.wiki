@@ -14,4 +14,4 @@ The leaderboard will display the following information.
 | Rank | Player | Threat per Second (TPS) | Total Threat | 
 --- | --- | --- | --- |  
 
-Use the arrows at the bottom of the leader board to view additional pages of player ranking. 
+Use the arrows at the bottom of the leader board to view additional pages of player ranking. Rankings are updating every 5 minutes! Expect to see big changes on Tuesdays. 
