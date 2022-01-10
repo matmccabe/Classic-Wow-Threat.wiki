@@ -14,3 +14,8 @@ This application seeks to build on top of the extensive reporting capabilities o
 ### Current Developer Updates 
 
 Feature requests and bug reports can be submitted on the [Classic Threat GitHub](https://github.com/jvd33/ClassicThreat).
+
+### Developer Update Log
+| Date | Update | 
+| --- | --- |
+| 10/3/2020 | Added Missing Raids, Stabilized App Functionality | 
