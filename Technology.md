@@ -1,10 +1,11 @@
 ##
 This webpage discusses the technology used in this ClassicThreat application. 
 
-* [Python3.7.5](https://www.python.org/) - The entire backend is writen in Python 3.7.5, using FastAPI as the API framework.
-* [FastAPI](https://github.com/tiangolo/fastapi) - A powerful, completely async alternative to some of the more traditional Python frameworks
-* [Redis](https://redis.io/) - Used to cache report results (possibly for future analysis) to improve performance primarily
-* [VueJS/Quasar ](https://vuejs.org/)- A powerful and easy-to-use modern web dev framework
-  node.js - To support the frontend
-* [AWS ECS](https://aws.amazon.com/ecs/) - The entire application is hosted in ECS, with a service for the front end, backend, and redis server to provide 
-  autoscaling and scalability as needed since this does some pretty hefty calculations
+* [Python3.7.5](https://www.python.org/) - The entire backend is written in Python 3.7.5, using FastAPI as the API framework.
+* [FastAPI](https://github.com/tiangolo/fastapi) - FastAPI is a modern, fast(high-performance), web framework for building APIs with PYthon 3.6+ based on 
+  standard Python type hints. 
+* [Redis](https://redis.io/) - Redis is an open-source data structure used to cache data for review and performance analysis. 
+* [VueJS/Quasar ](https://vuejs.org/)- Web development framework. 
+* [node.js](https://nodejs.org/en/) - JavaScript runtime built on Chrome V8's JavaScript engine for front end support. 
+* [AWS ECS](https://aws.amazon.com/ecs/) - The entire application is hosted in ECS, with service for front end, backend, and Redis server to provide 
+  autoscaling and scalability as needed in order to support large calculations. 
