@@ -11,6 +11,7 @@ This application seeks to build on top of the extensive reporting capabilities o
 
 
 ### Technology Information For Contributors 
+* [ClassicThreat Technology ](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Technology)
 ### Current Developer Updates 
 
 Feature requests and bug reports can be submitted on the [Classic Threat GitHub](https://github.com/jvd33/ClassicThreat).
