@@ -1,5 +1,7 @@
 # Classic Threat API
 
+The Classic Threat API works with [Warcraft Logs](https://www.warcraftlogs.com/) to pull logs from recent boss encounters. 
+
 Classic Threat is developed using [FastAPI](https://github.com/tiangolo/fastapi) which has provided for an asynchronous alternative to traditional Python Frameworks. 
 
 The FastAPI web framework is used for building web APIs with Python 3.6+ based on standard Python type hints. 
@@ -14,5 +16,7 @@ The FastAPI web framework is used for building web APIs with Python 3.6+ based o
 ClassicThreat has been designed with the **typehints** syntax which allows declaring the type of a cariable. By declaring types for you variables, editors and tools can give you better support. 
 
 Additional information regarding Python type hints can be found at the [FastAPI Python Types Into](https://fastapi.tiangolo.com/python-types/)
+
+
 
  
