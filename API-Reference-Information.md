@@ -40,7 +40,7 @@ Additional information regarding Python type hints can be found at the [FastAPI 
 
 **Ranking**
 
-* Primary request GET will require /`rankings'
+* Primary request GET will require `/rankings`
 
 * The JSON return output will contain `Successful response`
 
