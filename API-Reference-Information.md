@@ -30,19 +30,19 @@ Additional information regarding Python type hints can be found at the [FastAPI 
 
 * GET requests will require `report_id`, `player_name`, and `boss_id`. 
 
-* The JSON return output will contain `report_id`, `player_name`, `bosses=[boss_id]` 
+* The JSON return output will contain `report_id`, `player_name`, `bosses=[boss_id]`. 
 
 **Threat**
 
 * GET require will require `threat_values`.
 
-* The JSON return output will contain `Threat calculation succeeded`
+* The JSON return output will contain `Threat calculation succeeded`.
 
 **Ranking**
 
-* Primary request GET will require `/rankings`
+* Primary request GET will require `/rankings`.
 
-* The JSON return output will contain `Successful response`
+* The JSON return output will contain `Successful response`.
 
 
 
