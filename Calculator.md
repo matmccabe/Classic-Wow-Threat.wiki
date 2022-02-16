@@ -9,12 +9,12 @@ The calculator provides a way to calculate threat for the three Classic World of
 * Druid
 * Paladin
 
-## Using The Threat Estimator 
+## Using the Threat Estimator 
 The threat estimator will calculate the total threat output on a selected raid boss encounter. 
-Fill out the fields provided on the Threat Estimator tool in order to generate estimated threat for the encounter and class you are playing. 
+Fill out the fields provided on the Threat Estimator tool in order to generate an estimated threat for the encounter and class you are playing. 
 
 ### Required Fields 
-1. **Character Name** Input your characters name in order to record threat and receive a ranking for the generated threat on a particular boss encounter. 
+1. **Character Name** Input your character's name in order to record threat and receive a ranking for the generated threat on a particular boss encounter. 
 2. **Log URL** Provide the URL for the classic warcraft encounter log in order for the ClassicThreat Application to review the encounter. 
 3. **Points in Defiance/Feral Instinct/Improved Righteous Fury** Add the points or stacks of Defiance/Feral Instinct/Improved Righteous Fury (Appropriate to your class) to the calculator. 
 4. **(Optional) Bosses** Select the specific boss encounter for more accuracy on the threat calculation, and rank your threat generation on the 
