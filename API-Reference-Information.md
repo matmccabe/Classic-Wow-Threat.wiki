@@ -23,12 +23,13 @@ The FastAPI web framework is used for building web APIs with Python 3.6+ based o
 *Designed around these standards, after a meticulous study. Instead of an afterthought layer on top.
 *This also allows using automatic **client code generation** in many languages. 
 
-ClassicThreat has been designed with the **typehints** syntax which allows declaring the type of a cariable. By declaring types for you variables, editors and tools can give you better support. 
+ClassicThreat has been designed with the **typehints** syntax which allows declaring the type of a variable. By declaring types for your variables, editors and tools can give you better support. 
 
 Additional information regarding Python type hints can be found at the [FastAPI Python Types Into](https://fastapi.tiangolo.com/python-types/)
 
+## Authentication 
 
-
+Classic Threat ut 
 
 
 ## API Operations
