@@ -1,8 +1,8 @@
 # Classic Threat API
 
-The Classic Threat API works with [Warcraft Logs](https://www.warcraftlogs.com/) to pull logs from recent boss encounters. 
+The ClassicThreat API works with [Warcraft Logs](https://www.warcraftlogs.com/) to pull logs from recent boss encounters. 
 
-The Classic Threat API functions from the front end in order to complete three primary functions: 
+The ClassicThreat API functions from the front end in order to complete three primary functions: 
 
 1. Retrieve log data from Warcraft Logs, which includes API authentication. 
 
@@ -12,7 +12,7 @@ The Classic Threat API functions from the front end in order to complete three p
 
 
 ## Technology
-Classic Threat is developed using [FastAPI](https://github.com/tiangolo/fastapi) which has provided an asynchronous alternative to traditional Python Frameworks. 
+ClassicThreat is developed using [FastAPI](https://github.com/tiangolo/fastapi) which has provided an asynchronous alternative to traditional Python Frameworks. 
 
 The FastAPI web framework is used for building web APIs with Python 3.6+ based on standard Python type hints. 
 
