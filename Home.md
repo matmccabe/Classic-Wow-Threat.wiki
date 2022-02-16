@@ -4,13 +4,13 @@
 
 This application seeks to build on top of the extensive reporting capabilities of [Warcraft Logs](https://www.warcraftlogs.com/) in an effort to improve tank performance. 
 
-### The Web Application provides three main features:
+### The Web Application Provides Three Main Features:
 1. [Calculator ](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Calculator)
 2. [Rankings ](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Ranking)
 3. [Threat Values](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Threat-Values)
 
 
-### Technology Information For Contributors 
+### Technology Information for Contributors 
 * [ClassicThreat Technology ](https://github.com/matmccabe/Classic-Wow-Threat/wiki/Technology)
 ### Current Developer Updates 
 
