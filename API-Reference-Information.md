@@ -63,7 +63,7 @@ Environment variables are used for API URLs and API keys, make either a global `
 
 
 
-## API Operations
+## API Operations (in progress) 
 
 * The API will return all information in JSON (JavaScript Object Notation) for the system. The system will provide output for character and boss information, threat calculation, and ranking. 
 
