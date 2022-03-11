@@ -9,7 +9,7 @@ The rankings feature is separated by class, for each raid boss encounter.
 First Select the boss encounter in the field provided at the top of the screen. 
 After selecting the boss encounter, you may search for a specific player by name. 
 
-### Leader Board 
+### Leader board 
 The leaderboard will display the following information. 
 | Rank | Player | Threat per Second (TPS) | Total Threat | 
 --- | --- | --- | --- |  
