@@ -10,7 +10,7 @@ This webpage discusses the technology used in this ClassicThreat application.
 * [AWS ECS](https://aws.amazon.com/ecs/) - The entire application is hosted in ECS, with service for front end, backend, and Redis server to provide 
   autoscaling and scalability as needed in order to support large calculations. 
 
-### Building Prod
+### Building prod
 Building prod will require:
 
 ```$ docker-compose up --build```
