@@ -31,7 +31,7 @@ Additional information regarding Python type hints can be found at the [FastAPI 
 
 You will need to have a [Warcraft Logs](https://www.warcraftlogs.com/) public key for the environment variable. 
 
-## Developer Requirements and Information
+## Developer requirements and information
 * Python3.7.5
 * NodeJS 13.5
 * Docker/Docker-compose. 
@@ -50,7 +50,7 @@ The backend API will now be running on ``` localhost:8000```
 The local redis instance is not necessary to run the application. However, using a local cache is required for several of the application functions to operate as intended. 
 Without the local cache, rankings will not process and the application will refetch events every time a calculation request is submitted. The local cache will also identify regressions since the calculations will process regardless of the existence of a chache or not, and the connections errors are swallowed.
 
-### Building and Running the Frontend
+### Building and running the frontend
 First NodeJK and NPM will be required. 
 ```
 $ cd tps-calc-ui
@@ -63,7 +63,7 @@ Environment variables are used for API URLs and API keys, make either a global `
 
 
 
-## API Operations (in progress) 
+## API operations (in progress) 
 
 * The API will return all information in JSON (JavaScript Object Notation) for the system. The system will provide output for character and boss information, threat calculation, and ranking. 
 
